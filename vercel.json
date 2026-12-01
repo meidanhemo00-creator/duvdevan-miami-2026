@@ -31,6 +31,17 @@
       "source": "/resilience",
       "destination": "/resilience/",
       "permanent": true
+    },
+    {
+      "source": "/monthly-newsletter",
+      "destination": "/monthly-newsletter/",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/monthly-newsletter/:path*",
+      "destination": "https://hachodesh-baduvdevan.vercel.app/:path*"
     }
   ]
 }
