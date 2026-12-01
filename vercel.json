@@ -40,6 +40,14 @@
   ],
   "rewrites": [
     {
+      "source": "/monthly-newsletter/",
+      "destination": "https://hachodesh-baduvdevan.vercel.app/index.html"
+    },
+    {
+      "source": "/monthly-newsletter/:dir/",
+      "destination": "https://hachodesh-baduvdevan.vercel.app/:dir/index.html"
+    },
+    {
       "source": "/monthly-newsletter/:path*",
       "destination": "https://hachodesh-baduvdevan.vercel.app/:path*"
     }
