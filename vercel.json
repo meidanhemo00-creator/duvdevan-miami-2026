@@ -36,6 +36,11 @@
       "source": "/monthly-newsletter",
       "destination": "/monthly-newsletter/",
       "permanent": true
+    },
+    {
+      "source": "/impact",
+      "destination": "/impact/",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -50,6 +55,14 @@
     {
       "source": "/monthly-newsletter/:path*",
       "destination": "https://hachodesh-baduvdevan.vercel.app/:path*"
+    },
+    {
+      "source": "/impact/",
+      "destination": "https://fod-impact.vercel.app/index.html"
+    },
+    {
+      "source": "/impact/:path*",
+      "destination": "https://fod-impact.vercel.app/:path*"
     }
   ]
 }
