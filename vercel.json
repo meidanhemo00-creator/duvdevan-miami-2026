@@ -58,7 +58,7 @@
     },
     {
       "source": "/impact/",
-      "destination": "https://fod-impact.vercel.app/index.html"
+      "destination": "https://fod-impact.vercel.app/"
     },
     {
       "source": "/impact/:path*",
