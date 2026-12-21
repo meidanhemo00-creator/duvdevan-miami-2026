@@ -41,6 +41,11 @@
       "source": "/impact",
       "destination": "/impact/",
       "permanent": true
+    },
+    {
+      "source": "/2026",
+      "destination": "/2026/",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -63,6 +68,14 @@
     {
       "source": "/impact/:path*",
       "destination": "https://fod-impact.vercel.app/:path*"
+    },
+    {
+      "source": "/2026/",
+      "destination": "https://fod-2026.vercel.app/"
+    },
+    {
+      "source": "/2026/:path*",
+      "destination": "https://fod-2026.vercel.app/:path*"
     }
   ]
 }
