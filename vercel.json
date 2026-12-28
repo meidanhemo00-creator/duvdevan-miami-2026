@@ -46,6 +46,11 @@
       "source": "/2026",
       "destination": "/2026/",
       "permanent": true
+    },
+    {
+      "source": "/recap",
+      "destination": "/recap/",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -76,6 +81,14 @@
     {
       "source": "/2026/:path*",
       "destination": "https://fod-2026.vercel.app/:path*"
+    },
+    {
+      "source": "/recap/",
+      "destination": "https://fod-2026-public.vercel.app/"
+    },
+    {
+      "source": "/recap/:path*",
+      "destination": "https://fod-2026-public.vercel.app/:path*"
     }
   ]
 }
