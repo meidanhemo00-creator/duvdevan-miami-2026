@@ -51,6 +51,11 @@
       "source": "/recap",
       "destination": "/recap/",
       "permanent": true
+    },
+    {
+      "source": "/library",
+      "destination": "/library/",
+      "permanent": false
     }
   ],
   "rewrites": [
@@ -89,6 +94,14 @@
     {
       "source": "/recap/:path*",
       "destination": "https://fod-2026-public.vercel.app/:path*"
+    },
+    {
+      "source": "/library/",
+      "destination": "https://duvdevan-library-team.vercel.app/"
+    },
+    {
+      "source": "/library/:path*",
+      "destination": "https://duvdevan-library-team.vercel.app/:path*"
     }
   ]
 }
